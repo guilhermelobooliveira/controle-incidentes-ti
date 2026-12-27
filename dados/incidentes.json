@@ -1,0 +1,32 @@
+[
+  {
+    "id": "INC-0001",
+    "titulo": "Acesso indisponível ao portal interno",
+    "descricao": "Cenário fictício: usuário de demonstração recebe erro ao abrir o portal.",
+    "categoria": "aplicacao",
+    "prioridade": "alta",
+    "status": "em_atendimento",
+    "criado_em": "2026-01-12T13:15:00+00:00",
+    "atualizado_em": "2026-01-12T13:40:00+00:00"
+  },
+  {
+    "id": "INC-0002",
+    "titulo": "Lentidão simulada na rede do laboratório",
+    "descricao": "Cenário fictício: transferência de arquivo de teste leva mais tempo que o esperado.",
+    "categoria": "rede",
+    "prioridade": "media",
+    "status": "aberto",
+    "criado_em": "2026-01-12T14:05:00+00:00",
+    "atualizado_em": "2026-01-12T14:05:00+00:00"
+  },
+  {
+    "id": "INC-0003",
+    "titulo": "Solicitação de desbloqueio de conta de teste",
+    "descricao": "Cenário fictício: conta genérica de laboratório bloqueada após tentativas de login.",
+    "categoria": "acesso",
+    "prioridade": "baixa",
+    "status": "resolvido",
+    "criado_em": "2026-01-12T14:20:00+00:00",
+    "atualizado_em": "2026-01-12T14:45:00+00:00"
+  }
+]
